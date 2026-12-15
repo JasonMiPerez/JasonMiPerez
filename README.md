@@ -6,7 +6,7 @@ Computer engineering at **The City College of New York**. I build systems for ro
 
 | Project | My work and what you can explore |
 | --- | --- |
-| **[SO-101 Pick and Place](https://github.com/JasonMiPerez/so101-pick-and-place)** | Demonstration collection, ACT training, and causal gripper control. [Watch the robot move a block onto a plate](https://www.youtube.com/watch?v=zE7QvGqxlQA), then run the offline controller example. |
+| **[SO-101 Pick and Place](https://github.com/JasonMiPerez/so101-pick-and-place)** | Demonstration collection, ACT training, and causal gripper control. [Watch the robot move a block onto a plate](https://www.youtube.com/watch?v=zE7QvGqxlQA), then [download the trained model](https://github.com/JasonMiPerez/so101-pick-and-place/releases/tag/model-v1) or run the offline controller example. |
 | **[NYC Mobility Observatory](https://github.com/JasonMiPerez/nyc-mobility-observatory)** | CPU/GPU pipelines and benchmarks over 20.3 million source taxi records. [Explore the dashboard](https://jasonmiperez.github.io/nyc-mobility-observatory/) or inspect the [measurement methodology](https://github.com/JasonMiPerez/nyc-mobility-observatory/blob/main/docs/native-pipeline-results.md). |
 | **[BLAST Reliable UDP](https://github.com/JasonMiPerez/blast-reliable-udp)** | Receiver with missing-record tracking and double-buffered disk writing; built with sender author Yusuf Dirawi. Includes measured packet-loss experiments and integrity checks. |
 | **[Sinkhorn CPU/GPU Benchmark](https://github.com/JasonMiPerez/sinkhorn-cpu-gpu-benchmark)** | Matched NumPy/CuPy optimal-transport solver, analytic checks, and 672 retained measurements. See where batching changes the CPU/GPU crossover, including transfer costs. |
