@@ -29,6 +29,6 @@ Coauthor of [*Stability and Reproducibility in Heuristic Unitary Synthesis for Q
 | Digital hardware | [FP8 dot product in VHDL](https://github.com/JasonMiPerez/fp8-dot-product-vhdl) · [Signed CMOS multiplier](https://github.com/JasonMiPerez/cmos-signed-multiplier) · [16-bit CMOS counter](https://github.com/JasonMiPerez/cmos-16-bit-counter) |
 | GPU integration | [CUDA spatial indexing](https://github.com/JasonMiPerez/cuda-spatial-indexing) · [CUDA Haversine for Python](https://github.com/JasonMiPerez/cuda-haversine-python) |
 | Optimization and estimation | [Water-restoration optimization](https://github.com/JasonMiPerez/water-restoration-optimization) · [WaterBridge estimation](https://github.com/JasonMiPerez/waterbridge-estimation-benchmark) |
-| Mathematical tools | [Bloch sphere lab](https://github.com/JasonMiPerez/bloch-sphere-lab) · [Numerical methods lab](https://github.com/JasonMiPerez/numerical-methods-lab) |
+| Mathematical tools | [Bloch sphere lab](https://github.com/JasonMiPerez/bloch-sphere-lab) · [Gaussian elimination](https://github.com/JasonMiPerez/gaussian-elimination) · [Numerical methods lab](https://github.com/JasonMiPerez/numerical-methods-lab) |
 
 For each project, I document my contribution, collaborators, setup, and validation.
