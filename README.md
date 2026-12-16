@@ -10,7 +10,7 @@ Computer engineering at **The City College of New York**. I build systems for ro
 | **[NYC Mobility Observatory](https://github.com/JasonMiPerez/nyc-mobility-observatory)** | CPU/GPU pipelines and benchmarks over 20.3 million source taxi records. [Explore the dashboard](https://jasonmiperez.github.io/nyc-mobility-observatory/) or inspect the [measurement methodology](https://github.com/JasonMiPerez/nyc-mobility-observatory/blob/main/docs/native-pipeline-results.md). |
 | **[BLAST Reliable UDP](https://github.com/JasonMiPerez/blast-reliable-udp)** | Receiver with missing-record tracking and double-buffered disk writing; built with sender author Yusuf Dirawi. Includes measured packet-loss experiments and integrity checks. |
 | **[Sinkhorn CPU/GPU Benchmark](https://github.com/JasonMiPerez/sinkhorn-cpu-gpu-benchmark)** | Matched NumPy/CuPy optimal-transport solver, analytic checks, and 672 retained measurements. See where batching changes the CPU/GPU crossover, including transfer costs. |
-| **[Apple M2 GEMM Benchmark](https://github.com/JasonMiPerez/apple-m2-gemm-benchmark)** | FP64 NEON/FMA kernel, odd-size handling, and scalar O0/O3 comparisons. Historical results are accompanied by 144 fresh numerical checks. |
+| **[Apple M2 GEMM Benchmark](https://github.com/JasonMiPerez/apple-m2-gemm-benchmark)** | FP64 NEON/FMA kernel, odd-size handling, and scalar O0/O3 comparisons. Historical results are accompanied by 144 numerical correctness checks. |
 | **[TrueFare: merged contribution](https://github.com/yuss93/truefare/pull/1)** | CSV trip imports, API validation, evaluation tooling, and multilingual frontend improvements for the IBM AI Builders Challenge. |
 
 ## Quantum computing research
@@ -31,4 +31,4 @@ Coauthor of [*Stability and Reproducibility in Heuristic Unitary Synthesis for Q
 | Optimization and estimation | [Water-restoration optimization](https://github.com/JasonMiPerez/water-restoration-optimization) · [WaterBridge estimation](https://github.com/JasonMiPerez/waterbridge-estimation-benchmark) |
 | Mathematical tools | [Bloch sphere lab](https://github.com/JasonMiPerez/bloch-sphere-lab) · [Numerical methods lab](https://github.com/JasonMiPerez/numerical-methods-lab) |
 
-Each repository explains my contribution, collaborators, validation, and limitations. Historical measurements are distinguished from current checks. Course Trek and broader working research collections remain private.
+For each project, I document my contribution, collaborators, setup, and validation.
